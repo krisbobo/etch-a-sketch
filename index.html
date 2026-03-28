@@ -12,14 +12,13 @@
     .container {
         display: flex;
         flex-wrap: wrap; /* Allows items to wrap to new lines */
-        width: 900px;
-        height: 900px;
+        width: 960px;
+        height: 960px;
         border: 1px solid black;
-        margin: auto;
+        margin: 1rem auto;
     }
 
     .grid-item {
-        width: calc(100% / 16);
         border: 1px solid #ccc;
         box-sizing: border-box; /* Ensures border is included in the element's total width/height */
     }
@@ -31,6 +30,7 @@
   </style>
 </head>
 <body>
+  <button class="popup">Number of squares</button>
   <div class="container"></div>
 
   <script src="./script.js"></script>
